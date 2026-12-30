@@ -73,6 +73,6 @@ automação, containers e entrega contínua.**
 
 💼  DevOps Engineer — Nexux Lubrificação & Confiabilidade (2025 — atual)
 
-🎓  Pós-graduação em DevOps e Continuous Software Engineering — PUC Minas (em andamento)
+🎓  Pós-graduação em DevOps e Continuous Software Engineering — PUC Minas (2026)
 
 🎓  Tecnólogo em Análise e Desenvolvimento de Sistemas — FAESA (2024)
